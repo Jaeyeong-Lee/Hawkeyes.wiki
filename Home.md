@@ -1,6 +1,0 @@
-### Project
-* JDK Version
-* IDE : 
-
-*
-
