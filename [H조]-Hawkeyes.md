@@ -49,8 +49,31 @@ master
 
 ### 커밋
  - 200 LOC / 1 commit
- : [Add], [Mod], [Hotfix], [Refactoring], [Setup] ...
+  : [Add], [Mod], [Hotfix], [Refactoring], [Setup] ...
  - ammend commit..
+
+PR
+master
+[Hotfix]_MOD변경 : 전화번호 변경하는데 에러가 있어서
+ - 전화번호 찾는 부분 수정 (asb) 
+ - 자료구조 반영 부분 개발 (dfe3) X 👎 : 오타 정도..?
+ - 테스트 코드 개발 (fff)
+----------------- (코드리뷰) -----------------
+ - 자료구조 반영 부분 수정 dfe3 지적받았음 (9e2)
+   revert : 커밋을 없애버림
+   .. cherrypick(**)
+----------------- (코드리뷰) ----------------
+
+
+
+
+
+push : 몰아서
+commit history : local repository 
+
+
+
+
 
 
 
