@@ -66,19 +66,32 @@ master
 ----------------- (코드리뷰) ----------------
 
 
-
-
-
 push : 몰아서
 commit history : local repository 
 
 
+### 요구 사항 분배 / 설계 
+## 가독성, 유지보수성 ##
+
+* input 
+* parse
+
+ * add
+ * mod / search / delete
+  * option
+
+* output
+
++ sort // 저장 시점, print 시점
+
+
+* 자료구조 : treemap<K(사번), V(Employ)> 여러 개 
+TDD 메소드 별 여러 개, 기능 별, mock 사용 경우 <가점>
 
 
 
+  
 
-
-### 요구 사항 분배 / 설계
 
 
 
