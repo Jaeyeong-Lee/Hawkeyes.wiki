@@ -25,7 +25,7 @@
 
 
 ### 리뷰 정책
-* ..
+* PR Request가 Review 2건 완료 확인 후 직접 Merge 진행한다.
 * ..
 
 
