@@ -15,8 +15,10 @@
 
 ### Project
 * JDK Version : JDK 1.8
-* IDE : -
+* IDE : IntelliJ
 * UML : PUML(*), STAR UML (불편)
+* jUnit: junit 5.8.1 
+* mock : mockito-all-1.10.19 버전 사용
 
 ### 코딩 스타일
 * Google Style : 기본 제공
